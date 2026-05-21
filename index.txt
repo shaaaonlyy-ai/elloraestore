@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="malay">
+<head>
+    <meta charset="UTF-8">
+    <title>Elloraeee Storeee</title>
+</head>
+
+<body style="background-color: pink; font-family: Arial; text-align: center;">
+
+    <h1 style="font-size: 50px;">
+        <marquee>WELCOME TO ELLORAEEE STOREEE</marquee>
+    </h1>
+
+    <p style="font-size: 20px; width: 80%; margin: auto;">
+        Projek ini bertujuan untuk menghasilkan sebuah laman web bertemakan busines yang memaparkan senarai harga di ELLORAEEE STOREEE .
+        Website ini direka menggunakan HTML sahaja bagi memenuhi keperluan tugasan kursus pembangunan web peringkat diploma .
+    </p>
+
+    <br>
+    <div style="text-align: center;">
+    <img src="images/detailshop.jpeg"
+    style="width: 80%; max-width: 700px; border: 2px solid #5a3b2e;">
+
+    <br><br>
+
+    <a href="nextpage.html">
+    <button>Next Page</button>
+</a>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Next Page</title>
+
+    <style>
+        body {
+            background-color: #ffe6f0;
+            font-family: Arial;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            background-color: #fff0f6;
+            width: 85%;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 40px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        iframe {
+            border-radius: 15px;
+            border: 3px solid #f5a3c7;
+        }
+
+        button {
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ff1493;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to Elloraee💕</h1>
+
+        <p>
+            Video di bawah dimasukkan daripada YouTube menggunakan iframe.
+            Video ini disetkan untuk autoplay dan mute secara automatik.
+        </p>
+
+        <br>
+
+        <!-- VIDEO YOUTUBE AUTOPLAY + MUTE -->
+        <iframe width="720" height="405"
+            src="https://youtu.be/vwn2HGWSKgc?si=EajrlluWlsH_9CuH"
+            title="YouTube video"
+            allow="autoplay; encrypted-media"
+            allowfullscreen>
+        </iframe>
+
+        <br><br>
+
+        <a href="index.html">
+            <button>⬅ Back to Home</button>
+        </a>
+
+    </div>
+
+</body>
+</html>
